@@ -1,0 +1,14 @@
+# Data Manipulation
+pandas
+numpy
+
+# Statistical Analysis
+scipy
+
+# Visualization
+matplotlib
+seaborn
+plotly
+
+# Dashboard
+streamlit
